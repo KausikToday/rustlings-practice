@@ -4,10 +4,19 @@ fn bigger(a: i32, b: i32) -> i32 {
     // Do not use:
     // - another function call
     // - additional variables
+    if a == b {
+        return a;
+    } else if a > b {
+        return a;
+    } else {
+        return b;
+    }
 }
 
 fn main() {
     // You can optionally experiment here.
+    let result: i32 = bigger(2, 3);
+    println!("{result}");
 }
 
 // Don't mind this for now :)
